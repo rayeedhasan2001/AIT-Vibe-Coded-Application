@@ -1,0 +1,1 @@
+{"name":"alder-salon-queue","version":"1.0.0","private":true,"type":"module","engines":{"node":"24.x"},"scripts":{"start":"node server.js","test":"node --test test/*.test.js"}}
